@@ -1,6 +1,6 @@
-# StudyFlow — AI-Powered Learning Platform
+# AI Study Buddy — AI-Powered Learning Platform
 
-StudyFlow is an all-in-one learning platform designed to help students actively understand and retain concepts. It converts static study material into interactive quizzes, provides performance insights, and supports focused study sessions.
+AI Study Buddy is an all-in-one learning platform designed to help students actively understand and retain concepts. It converts static study material into interactive quizzes, provides performance insights, and supports focused study sessions.
 
 ---
 
